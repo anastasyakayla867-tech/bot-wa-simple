@@ -1,0 +1,10 @@
+{
+  "name": "bot-wa-simple",
+  "main": "bot.js",
+  "dependencies": {
+    "whatsapp-web.js": "latest",
+    "qrcode-terminal": "latest",
+    "express": "latest"
+  },
+  "scripts": { "start": "node bot.js" }
+}
